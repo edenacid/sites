@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head><title>QAF — карта сайта</title></head>
+<body>
+<outline text="Главная [1]">
+<outline text="Как мы работаем [1]">
+</outline>
+<outline text="Услуги (меню, без страницы)">
+<outline text="Сборка команды [2]">
+</outline>
+<outline text="Лидер + команда [2]">
+</outline>
+<outline text="Оценка совместимости [2]">
+</outline>
+<outline text="Пересборка команды [2]">
+</outline>
+<outline text="Сопровождение 3 месяца [2]">
+</outline>
+</outline>
+<outline text="Проекты — список [2]">
+<outline text="Проект — страница кейса [2]">
+</outline>
+</outline>
+<outline text="О нас [2]">
+</outline>
+<outline text="Кандидатам [1; вакансии — 2]">
+<outline text="Вакансия [2]">
+<outline text="Отклик отправлен [2]">
+</outline>
+</outline>
+</outline>
+<outline text="Контакты [1]">
+<outline text="Заявка отправлена [1]">
+</outline>
+</outline>
+<outline text="Политика конфиденциальности [1]">
+</outline>
+<outline text="404 [1]">
+</outline>
+</outline>
+</body>
+</opml>
